@@ -126,4 +126,4 @@ product_f1 = f1_score(y_val_p, product_preds, average='macro')
 
 # f1-score
 print("Hazard-type Macro F1-score:", round(hazard_f1, 4))
-print("Product-category Macro F1-score:", round(product_f1, 4))# Please write your code for the best performing system here ...
+print("Product-category Macro F1-score:", round(product_f1, 4))
