@@ -17,7 +17,6 @@ from sklearn.utils import shuffle
 from lightgbm import LGBMClassifier
 
 warnings.filterwarnings("ignore", category=FutureWarning)
-warnings.filterwarnings("ignore", category=UserWarning)
 
 # load data
 df = pd.read_csv('train.csv')
@@ -82,7 +81,6 @@ hazard_model = make_pipeline(
 full_text_pipeline_p = Pipeline([
     ('cleaner', TextCleaner()),
     ('tfidf', TfidfVectorizer(
-        stop_words='english',
         max_features=8000,
         ngram_range=(1, 3),
         analyzer='char_wb',  
