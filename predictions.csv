@@ -16,20 +16,20 @@ TEST_14,biological
 TEST_15,chemical
 TEST_16,foreign bodies
 TEST_17,allergens
-TEST_18,packaging defect
+TEST_18,organoleptic aspects
 TEST_19,chemical
-TEST_20,organoleptic aspects
+TEST_20,biological
 TEST_21,foreign bodies
 TEST_22,allergens
 TEST_23,biological
 TEST_24,foreign bodies
-TEST_25,fraud
+TEST_25,allergens
 TEST_26,allergens
 TEST_27,fraud
-TEST_28,other hazard
+TEST_28,biological
 TEST_29,allergens
 TEST_30,foreign bodies
-TEST_31,biological
+TEST_31,organoleptic aspects
 TEST_32,fraud
 TEST_33,allergens
 TEST_34,foreign bodies
@@ -48,17 +48,17 @@ TEST_46,foreign bodies
 TEST_47,allergens
 TEST_48,allergens
 TEST_49,biological
-TEST_50,foreign bodies
+TEST_50,chemical
 TEST_51,foreign bodies
 TEST_52,biological
 TEST_53,foreign bodies
 TEST_54,chemical
 TEST_55,biological
-TEST_56,other hazard
+TEST_56,foreign bodies
 TEST_57,biological
 TEST_58,biological
 TEST_59,fraud
-TEST_60,packaging defect
+TEST_60,other hazard
 TEST_61,biological
 TEST_62,biological
 TEST_63,foreign bodies
@@ -74,13 +74,13 @@ TEST_72,biological
 TEST_73,biological
 TEST_74,biological
 TEST_75,biological
-TEST_76,allergens
+TEST_76,fraud
 TEST_77,biological
 TEST_78,allergens
 TEST_79,biological
 TEST_80,allergens
 TEST_81,foreign bodies
-TEST_82,fraud
+TEST_82,chemical
 TEST_83,biological
 TEST_84,biological
 TEST_85,fraud
@@ -93,7 +93,7 @@ TEST_91,biological
 TEST_92,biological
 TEST_93,biological
 TEST_94,foreign bodies
-TEST_95,allergens
+TEST_95,fraud
 TEST_96,allergens
 TEST_97,allergens
 TEST_98,biological
@@ -104,7 +104,7 @@ TEST_102,allergens
 TEST_103,biological
 TEST_104,biological
 TEST_105,foreign bodies
-TEST_106,organoleptic aspects
+TEST_106,fraud
 TEST_107,chemical
 TEST_108,chemical
 TEST_109,chemical
@@ -120,7 +120,7 @@ TEST_118,allergens
 TEST_119,allergens
 TEST_120,allergens
 TEST_121,allergens
-TEST_122,other hazard
+TEST_122,biological
 TEST_123,allergens
 TEST_124,allergens
 TEST_125,biological
@@ -218,7 +218,7 @@ TEST_216,allergens
 TEST_217,foreign bodies
 TEST_218,allergens
 TEST_219,allergens
-TEST_220,biological
+TEST_220,organoleptic aspects
 TEST_221,allergens
 TEST_222,allergens
 TEST_223,biological
@@ -239,7 +239,7 @@ TEST_237,allergens
 TEST_238,allergens
 TEST_239,fraud
 TEST_240,allergens
-TEST_241,foreign bodies
+TEST_241,other hazard
 TEST_242,other hazard
 TEST_243,other hazard
 TEST_244,other hazard
@@ -248,12 +248,12 @@ TEST_246,allergens
 TEST_247,foreign bodies
 TEST_248,fraud
 TEST_249,allergens
-TEST_250,foreign bodies
+TEST_250,packaging defect
 TEST_251,allergens
 TEST_252,allergens
 TEST_253,allergens
 TEST_254,allergens
-TEST_255,other hazard
+TEST_255,packaging defect
 TEST_256,allergens
 TEST_257,allergens
 TEST_258,allergens
@@ -295,7 +295,7 @@ TEST_293,chemical
 TEST_294,allergens
 TEST_295,allergens
 TEST_296,foreign bodies
-TEST_297,packaging defect
+TEST_297,chemical
 TEST_298,allergens
 TEST_299,foreign bodies
 TEST_300,foreign bodies
@@ -324,7 +324,7 @@ TEST_322,allergens
 TEST_323,allergens
 TEST_324,allergens
 TEST_325,biological
-TEST_326,other hazard
+TEST_326,fraud
 TEST_327,allergens
 TEST_328,allergens
 TEST_329,allergens
@@ -364,13 +364,13 @@ TEST_362,biological
 TEST_363,biological
 TEST_364,allergens
 TEST_365,allergens
-TEST_366,fraud
+TEST_366,chemical
 TEST_367,allergens
 TEST_368,biological
 TEST_369,foreign bodies
 TEST_370,foreign bodies
 TEST_371,allergens
-TEST_372,chemical
+TEST_372,biological
 TEST_373,allergens
 TEST_374,allergens
 TEST_375,foreign bodies
@@ -430,9 +430,9 @@ TEST_428,biological
 TEST_429,biological
 TEST_430,allergens
 TEST_431,biological
-TEST_432,chemical
+TEST_432,fraud
 TEST_433,foreign bodies
-TEST_434,other hazard
+TEST_434,fraud
 TEST_435,allergens
 TEST_436,foreign bodies
 TEST_437,allergens
@@ -457,15 +457,15 @@ TEST_455,allergens
 TEST_456,biological
 TEST_457,allergens
 TEST_458,allergens
-TEST_459,chemical
-TEST_460,biological
+TEST_459,biological
+TEST_460,organoleptic aspects
 TEST_461,chemical
 TEST_462,allergens
 TEST_463,biological
 TEST_464,foreign bodies
 TEST_465,biological
 TEST_466,biological
-TEST_467,chemical
+TEST_467,other hazard
 TEST_468,allergens
 TEST_469,allergens
 TEST_470,allergens
@@ -497,7 +497,7 @@ TEST_495,allergens
 TEST_496,biological
 TEST_497,biological
 TEST_498,biological
-TEST_499,foreign bodies
+TEST_499,packaging defect
 TEST_500,biological
 TEST_501,allergens
 TEST_502,biological
@@ -550,12 +550,12 @@ TEST_548,biological
 TEST_549,fraud
 TEST_550,biological
 TEST_551,foreign bodies
-TEST_552,allergens
+TEST_552,foreign bodies
 TEST_553,allergens
 TEST_554,chemical
 TEST_555,allergens
 TEST_556,fraud
-TEST_557,allergens
+TEST_557,fraud
 TEST_558,biological
 TEST_559,biological
 TEST_560,biological
@@ -571,7 +571,7 @@ TEST_569,foreign bodies
 TEST_570,biological
 TEST_571,allergens
 TEST_572,biological
-TEST_573,organoleptic aspects
+TEST_573,fraud
 TEST_574,fraud
 TEST_575,biological
 TEST_576,biological
@@ -592,7 +592,7 @@ TEST_590,foreign bodies
 TEST_591,allergens
 TEST_592,allergens
 TEST_593,biological
-TEST_594,biological
+TEST_594,organoleptic aspects
 TEST_595,biological
 TEST_596,biological
 TEST_597,allergens
@@ -602,7 +602,7 @@ TEST_600,other hazard
 TEST_601,allergens
 TEST_602,food additives and flavourings
 TEST_603,biological
-TEST_604,biological
+TEST_604,organoleptic aspects
 TEST_605,biological
 TEST_606,foreign bodies
 TEST_607,packaging defect
@@ -673,7 +673,7 @@ TEST_671,allergens
 TEST_672,biological
 TEST_673,biological
 TEST_674,allergens
-TEST_675,chemical
+TEST_675,other hazard
 TEST_676,biological
 TEST_677,foreign bodies
 TEST_678,allergens
@@ -696,10 +696,10 @@ TEST_694,biological
 TEST_695,biological
 TEST_696,biological
 TEST_697,foreign bodies
-TEST_698,chemical
+TEST_698,biological
 TEST_699,biological
 TEST_700,biological
-TEST_701,other hazard
+TEST_701,fraud
 TEST_702,foreign bodies
 TEST_703,biological
 TEST_704,allergens
@@ -709,7 +709,7 @@ TEST_707,biological
 TEST_708,foreign bodies
 TEST_709,biological
 TEST_710,biological
-TEST_711,biological
+TEST_711,organoleptic aspects
 TEST_712,fraud
 TEST_713,biological
 TEST_714,foreign bodies
@@ -745,7 +745,7 @@ TEST_743,allergens
 TEST_744,biological
 TEST_745,foreign bodies
 TEST_746,allergens
-TEST_747,organoleptic aspects
+TEST_747,foreign bodies
 TEST_748,allergens
 TEST_749,allergens
 TEST_750,biological
@@ -763,7 +763,7 @@ TEST_761,allergens
 TEST_762,biological
 TEST_763,biological
 TEST_764,biological
-TEST_765,organoleptic aspects
+TEST_765,packaging defect
 TEST_766,allergens
 TEST_767,foreign bodies
 TEST_768,biological
@@ -782,7 +782,7 @@ TEST_780,allergens
 TEST_781,allergens
 TEST_782,fraud
 TEST_783,biological
-TEST_784,organoleptic aspects
+TEST_784,fraud
 TEST_785,biological
 TEST_786,biological
 TEST_787,allergens
@@ -803,13 +803,13 @@ TEST_801,allergens
 TEST_802,organoleptic aspects
 TEST_803,foreign bodies
 TEST_804,allergens
-TEST_805,allergens
+TEST_805,fraud
 TEST_806,biological
 TEST_807,allergens
-TEST_808,food additives and flavourings
+TEST_808,other hazard
 TEST_809,foreign bodies
 TEST_810,biological
-TEST_811,chemical
+TEST_811,biological
 TEST_812,allergens
 TEST_813,biological
 TEST_814,allergens
@@ -817,7 +817,7 @@ TEST_815,allergens
 TEST_816,biological
 TEST_817,fraud
 TEST_818,foreign bodies
-TEST_819,chemical
+TEST_819,other hazard
 TEST_820,biological
 TEST_821,allergens
 TEST_822,allergens
@@ -835,16 +835,16 @@ TEST_833,foreign bodies
 TEST_834,chemical
 TEST_835,biological
 TEST_836,allergens
-TEST_837,allergens
+TEST_837,fraud
 TEST_838,allergens
 TEST_839,foreign bodies
 TEST_840,chemical
 TEST_841,allergens
-TEST_842,chemical
+TEST_842,organoleptic aspects
 TEST_843,biological
 TEST_844,allergens
-TEST_845,organoleptic aspects
-TEST_846,allergens
+TEST_845,packaging defect
+TEST_846,fraud
 TEST_847,allergens
 TEST_848,fraud
 TEST_849,allergens
@@ -871,7 +871,7 @@ TEST_869,allergens
 TEST_870,allergens
 TEST_871,biological
 TEST_872,biological
-TEST_873,fraud
+TEST_873,chemical
 TEST_874,allergens
 TEST_875,allergens
 TEST_876,allergens
@@ -939,11 +939,11 @@ TEST_937,foreign bodies
 TEST_938,allergens
 TEST_939,allergens
 TEST_940,biological
-TEST_941,allergens
+TEST_941,chemical
 TEST_942,allergens
 TEST_943,allergens
 TEST_944,foreign bodies
-TEST_945,chemical
+TEST_945,organoleptic aspects
 TEST_946,chemical
 TEST_947,fraud
 TEST_948,biological
@@ -951,18 +951,18 @@ TEST_949,fraud
 TEST_950,biological
 TEST_951,allergens
 TEST_952,foreign bodies
-TEST_953,fraud
+TEST_953,other hazard
 TEST_954,allergens
 TEST_955,allergens
 TEST_956,biological
 TEST_957,biological
 TEST_958,biological
-TEST_959,fraud
+TEST_959,allergens
 TEST_960,biological
 TEST_961,biological
-TEST_962,allergens
+TEST_962,other hazard
 TEST_963,allergens
-TEST_964,biological
+TEST_964,chemical
 TEST_965,biological
 TEST_966,biological
 TEST_967,biological
@@ -972,7 +972,7 @@ TEST_970,allergens
 TEST_971,allergens
 TEST_972,biological
 TEST_973,foreign bodies
-TEST_974,chemical
+TEST_974,biological
 TEST_975,allergens
 TEST_976,biological
 TEST_977,biological
